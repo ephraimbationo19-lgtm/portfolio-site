@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ece8de"/><stop offset="1" stop-color="#e0d9cb"/></linearGradient>
+    <linearGradient id="screen2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2620"/><stop offset="1" stop-color="#1f1b16"/></linearGradient>
+    <filter id="om2" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1f1b16" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg2)"/>
+  <!-- app logiciel d'entreprise : tableau de bord -->
+  <rect x="80" y="70" width="640" height="380" rx="14" fill="#c8c2b4" stroke="#a9a394" stroke-width="3" filter="url(#om2)"/>
+  <rect x="80" y="70" width="640" height="44" rx="14" fill="#bdb7a8"/>
+  <rect x="80" y="92" width="640" height="22" fill="#bdb7a8"/>
+  <rect x="104" y="124" width="190" height="300" rx="10" fill="url(#screen2)"/>
+  <rect x="120" y="150" width="150" height="16" rx="8" fill="#8a5a12"/>
+  <rect x="120" y="182" width="110" height="12" rx="6" fill="#c8c2b4" opacity="0.7"/>
+  <rect x="120" y="206" width="130" height="12" rx="6" fill="#c8c2b4" opacity="0.5"/>
+  <rect x="120" y="230" width="100" height="12" rx="6" fill="#c8c2b4" opacity="0.5"/>
+  <rect x="314" y="124" width="390" height="120" rx="10" fill="#e8e2d6"/>
+  <rect x="314" y="124" width="390" height="32" rx="10" fill="#bdb7a8"/>
+  <rect x="334" y="170" width="100" height="60" rx="8" fill="#8a5a12"/>
+  <rect x="450" y="170" width="100" height="60" rx="8" fill="#9c4a3b"/>
+  <rect x="566" y="170" width="100" height="60" rx="8" fill="#a8762a"/>
+  <rect x="314" y="264" width="390" height="160" rx="10" fill="#e8e2d6"/>
+  <rect x="314" y="264" width="390" height="32" rx="10" fill="#bdb7a8"/>
+  <!-- histogramme -->
+  <rect x="340" y="372" width="34" height="58" rx="4" fill="#8a5a12"/>
+  <rect x="390" y="350" width="34" height="80" rx="4" fill="#9c4a3b"/>
+  <rect x="440" y="326" width="34" height="104" rx="4" fill="#a8762a"/>
+  <rect x="490" y="344" width="34" height="86" rx="4" fill="#8a5a12"/>
+  <rect x="540" y="384" width="34" height="46" rx="4" fill="#9c4a3b"/>
+  <rect x="590" y="330" width="34" height="100" rx="4" fill="#a8762a"/>
+  <rect x="640" y="364" width="34" height="66" rx="4" fill="#8a5a12"/>
+</svg>

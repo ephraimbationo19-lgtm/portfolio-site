@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ece8de"/><stop offset="1" stop-color="#e0d9cb"/></linearGradient>
+    <linearGradient id="screen3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2620"/><stop offset="1" stop-color="#1f1b16"/></linearGradient>
+    <filter id="om3" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1f1b16" flood-opacity="0.18"/></filter>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg3)"/>
+  <!-- clavier -->
+  <rect x="90" y="380" width="620" height="90" rx="12" fill="#a9a394"/>
+  <g fill="#bdb7a8">
+    <rect x="120" y="400" width="60" height="22" rx="5"/><rect x="195" y="400" width="60" height="22" rx="5"/><rect x="270" y="400" width="60" height="22" rx="5"/><rect x="345" y="400" width="60" height="22" rx="5"/><rect x="420" y="400" width="60" height="22" rx="5"/><rect x="495" y="400" width="60" height="22" rx="5"/><rect x="570" y="400" width="90" height="22" rx="5"/>
+    <rect x="140" y="432" width="50" height="22" rx="5"/><rect x="205" y="432" width="50" height="22" rx="5"/><rect x="270" y="432" width="50" height="22" rx="5"/><rect x="335" y="432" width="140" height="22" rx="5"/><rect x="490" y="432" width="50" height="22" rx="5"/><rect x="555" y="432" width="50" height="22" rx="5"/><rect x="620" y="432" width="50" height="22" rx="5"/>
+  </g>
+  <!-- portable ouvert : écran installation OS -->
+  <rect x="150" y="60" width="500" height="320" rx="12" fill="#1f1b16" filter="url(#om3)"/>
+  <rect x="165" y="90" width="470" height="270" rx="8" fill="url(#screen3)"/>
+  <rect x="165" y="90" width="470" height="36" fill="#2f2a24"/>
+  <circle cx="190" cy="108" r="7" fill="#9c4a3b"/><circle cx="210" cy="108" r="7" fill="#8a5a12"/><circle cx="230" cy="108" r="7" fill="#8a5a12"/>
+  <!-- barre de progression installation -->
+  <rect x="240" y="230" width="320" height="18" rx="9" fill="#3a352e"/>
+  <rect x="240" y="230" width="220" height="18" rx="9" fill="#8a5a12"/>
+  <rect x="260" y="190" width="280" height="14" rx="7" fill="#c8c2b4" opacity="0.7"/>
+  <rect x="330" y="270" width="140" height="12" rx="6" fill="#c8c2b4" opacity="0.5"/>
+  <!-- icône système -->
+  <rect x="360" y="150" width="80" height="60" rx="8" fill="#8a5a12"/>
+</svg>
